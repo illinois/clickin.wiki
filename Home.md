@@ -14,19 +14,6 @@ ClickIn is a free and Open Source polling tool. With ClickIn, teachers can ask q
 - Respond to question (A-E)
 - Receive read receipt
 
-## Model
-
-### Session
-- Name (Ex: 'CS 125') 
-- Code (Ex: 'j5Tc')
-
-### User
-- Email
-
-### Question
-- Text
-- Answers (Ex: ['A', 'B', 'C', 'D', 'E'])
-
 ## Technology
 - React / React Native
 - Python Flask
