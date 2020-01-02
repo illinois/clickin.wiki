@@ -1,6 +1,6 @@
 # Welcome to the ClickIn wiki!
 
-ClickIn is a free and Open Source polling tool. With ClickIn, teachers can ask questions to students in lectures and get instant feedback.
+ClickIn is a **free, open source** polling tool. With this software, teachers can pose questions to a lecture of students and get instant feedback.
 
 ## Functionality
 
