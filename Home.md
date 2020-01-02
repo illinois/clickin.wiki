@@ -13,8 +13,3 @@ ClickIn is a free and Open Source polling tool. With ClickIn, teachers can ask q
 - Receive question
 - Respond to question (A-E)
 - Receive read receipt
-
-## Technology
-- React / React Native
-- Python Flask
-- WebSockets
