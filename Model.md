@@ -1,11 +1,12 @@
-# Model
-
-## Session
+## Class
 - Name (Ex: 'CS 125') 
 - Code (Ex: 'j5Tc')
+- Instructor
+- Students[]
 
 ## User
 - Email
+- Classes[]
 
 ## Question
 - Text
